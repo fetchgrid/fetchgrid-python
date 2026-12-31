@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fetchgrid"
+version = "0.1.0"
+description = "Zero-dependency Python SDK & CLI for FetchGrid & SocialGrid API: 58 real-time Instagram (Reels save_count, Stories, account country), LinkedIn (Proxycurl replacement), Facebook & Meta Ad Library EU reach endpoints."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "FetchGrid Team", email = "social@fetchgrid.cc" }]
+keywords = [
+  "instagram-api",
+  "linkedin-api",
+  "proxycurl-alternative",
+  "meta-ad-library",
+  "facebook-api",
+  "social-media-api",
+  "mcp",
+  "ai-agents",
+]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://api.fetchgrid.cc/?utm_source=pypi&utm_medium=sdk&ref=pypi_pkg"
+Documentation = "https://api.fetchgrid.cc/docs?ref=pypi_docs"
+"Get Free API Key" = "https://api.fetchgrid.cc/get-api-key?ref=pypi_key"
+"Prepaid Credits ($10+)" = "https://api.fetchgrid.cc/prepaid?ref=pypi_prepaid"
+"SocialGrid API" = "https://socialgridapi.social/?ref=pypi_socialgrid"
+
+[project.scripts]
+fetchgrid = "fetchgrid:main"
